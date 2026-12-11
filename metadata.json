@@ -1,0 +1,6 @@
+{
+  "name": "AI MOVIE STUDIO",
+  "description": "Mobile-friendly PWA studio to create AI videos, funny clips, dramas, action movies, short films, and full stories using images, text, and AI voices.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
